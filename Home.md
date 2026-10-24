@@ -11,10 +11,16 @@ at the moment i have one stakeholder but i want to get for more input in the fut
 website page ideas
 i would make five pages first off a home page that describes what the website is for and to show off the mascot that would be 3d model through out the website, the second page would be modeling where the page would go over the basics of character modeling and the tools most used by me, the third page would go over texturing i am still unsure right now what i would cover, the fourth page would be rigging where i would teach what i know on character rigging but i would redirect to other who are more skilled in rigging so the reader can get the best experience 
 
-wireframe one
+wireframe sketching
 i would make a very basic wire frame with a horizontal navigation bar at the top and the mascot on the right side of the screen with a footer
 
 week 2
 
 colour and typography
-before making a more in depth wireframe i needed to find out what colours i wanted to use and what fonts would help get a feeling across in my website
+before making a more in depth wireframe i needed to find out what colours i wanted to use and what fonts would help get a feeling across in my website and so for the colours i went to a website called color wheel which is a site with multiply ways of seeing colour pallets of your choosing and so using this site i found an array of soft colours/ pastel colours to make the site feel safe and welcoming and for the fonts i wanted the same feeling so i went to google fonts and searched around for soft round fonts i could use after a while i landed on the fonts Bevan and Space Grotesk i used the more bold Bevan for titles/h1 and i used Space Grotesk for everything else being P and h3 
+
+wireframe mockup
+using Microsoft PowerPoint i did a mockup of what my site could look like and made some temp art of the mascot i tried to be faith full to the sketchs but there was not a lot to work off of and so 1/3 of the layout was used for the mascot and the rest was the information but this was one of two mockups i made so the other mockup i made was similer but the same so i changed it so the ascot would be in a small box on the side and the information would be the focus
+
+asset compiling 
+at the end of the week i started compiling assets for the site like a small icon a sky backdrop and some temp art 
