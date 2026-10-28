@@ -2,7 +2,7 @@ Welcome to the Web_portfolio wiki this repo will be used to put all my work for 
 
 Week 1
 
-Idea/concept 
+Idea/concept > 
 when i started 3d modeling last year i found it difficult to find resources to start learning so making a resource made for newbies to teach them the basics. I'd give them other resources that are a little more complicated like proper texturing and how to make a good UV for a model knowledge i don't have but others can go in depth on 
 
 Stakeholder input
