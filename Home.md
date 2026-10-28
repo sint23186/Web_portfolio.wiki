@@ -2,7 +2,7 @@ Welcome to the Web_portfolio wiki this repo will be used to put all my work for 
 
 Week 1
 
-Idea/concept > 
+Idea/concept
 when i started 3d modeling last year i found it difficult to find resources to start learning so making a resource made for newbies to teach them the basics. I'd give them other resources that are a little more complicated like proper texturing and how to make a good UV for a model knowledge i don't have but others can go in depth on 
 
 Stakeholder input
@@ -24,3 +24,8 @@ using Microsoft PowerPoint i did a mockup of what my site could look like and ma
 
 asset compiling 
 at the end of the week i started compiling assets for the site like a small icon a sky backdrop and some temp art and in the future i hope to remember to continue to put assets here
+
+week 3
+
+Site file management 
+i created a system of file management for my site where  at the top we have an assets folder which holds all of the assets for the site this folder contains images which holds all my images this folder would hold some images and more sub folders being blender and ui blender would hold screenshots of blender to help teach and ui would hold images used for ui elements  
